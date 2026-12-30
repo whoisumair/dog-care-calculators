@@ -1,3 +1,5 @@
+![Dog Care Calculators](thumbnail.svg)
+
 # Dog Care Calculators
 
 Three free, no-sign-up tools for dog owners, in one fast page:
