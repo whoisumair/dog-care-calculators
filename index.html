@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dog Care Calculators — Age, Puppy Weight & Food</title>
+<meta name="description" content="Free dog age, puppy adult-weight and daily food calorie calculators with plain-language explanations.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <p class="eyebrow">Free tools · No sign-up</p>
+  <h1>Dog Care Calculators</h1>
+  <p class="lead">Three quick answers every dog owner asks for: how old is my dog in human years, how big will my puppy get, and how much should I feed each day?</p>
+</header>
+
+<main>
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-tab="age">Dog Age</button>
+    <button class="tab" data-tab="puppy">Puppy Weight</button>
+    <button class="tab" data-tab="food">Food Calories</button>
+  </div>
+
+  <section id="age" class="panel active">
+    <h2>Dog age in human years</h2>
+    <label>Dog's age (years)<input id="ageYears" type="number" min="0" max="30" step="0.5" value="3"></label>
+    <label>Size
+      <select id="ageSize">
+        <option value="4">Small (under 10 kg)</option>
+        <option value="5" selected>Medium (10–25 kg)</option>
+        <option value="6">Large (25–40 kg)</option>
+        <option value="7">Giant (over 40 kg)</option>
+      </select>
+    </label>
+    <button class="btn" id="ageBtn">Calculate</button>
+    <p class="result" id="ageResult" aria-live="polite"></p>
+    <p class="note">How it works: the first year counts as about 15 human years, the second adds about 9, and each year after that adds 4–7 depending on size. Larger dogs age faster.</p>
+  </section>
+
+  <section id="puppy" class="panel">
+    <h2>Puppy adult weight estimate</h2>
+    <label>Current weight (kg)<input id="pupWeight" type="number" min="0.1" step="0.1" value="4"></label>
+    <label>Age (weeks)<input id="pupWeeks" type="number" min="6" max="52" step="1" value="16"></label>
+    <button class="btn" id="pupBtn">Estimate adult weight</button>
+    <p class="result" id="pupResult" aria-live="polite"></p>
+    <p class="note">How it works: puppies reach a predictable share of their adult weight at each age (about 40% at 16 weeks, 60% at 24 weeks). Dividing current weight by that share estimates adult size.</p>
+  </section>
+
+  <section id="food" class="panel">
+    <h2>Daily food calories</h2>
+    <label>Dog's weight (kg)<input id="foodWeight" type="number" min="0.5" step="0.1" value="12"></label>
+    <label>Life stage / activity
+      <select id="foodFactor">
+        <option value="1.6" selected>Neutered adult</option>
+        <option value="1.8">Intact adult</option>
+        <option value="2">Active / working dog</option>
+        <option value="1">Weight loss</option>
+        <option value="3">Puppy under 4 months</option>
+        <option value="2">Puppy over 4 months</option>
+      </select>
+    </label>
+    <label>Food energy (kcal per cup)<input id="foodKcal" type="number" min="100" step="10" value="350"></label>
+    <button class="btn" id="foodBtn">Calculate daily food</button>
+    <p class="result" id="foodResult" aria-live="polite"></p>
+    <p class="note">How it works: resting energy (RER) = 70 × weight<sup>0.75</sup>, multiplied by a life-stage factor. Treats should stay under 10% of the daily total.</p>
+  </section>
+
+  <p class="disclaimer">These tools give estimates for healthy dogs. They do not replace your vet, especially for puppies, seniors, pregnancy or any health condition.</p>
+</main>
+<footer>Built by <a href="https://github.com/whoisumair">Umair Saeed</a> · Live versions also run on <a href="https://wagmentor.com/">WagMentor</a></footer>
+<script src="app.js"></script>
+</body>
+</html>
