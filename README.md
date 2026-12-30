@@ -6,7 +6,7 @@ Three free, no-sign-up tools for dog owners, in one fast page:
 2. **Puppy Weight** — estimated adult weight from current weight and age in weeks
 3. **Food Calories** — daily kcal from the standard RER formula (`70 × kg^0.75`) with life-stage factors, converted to cups
 
-- **Live demo:** https://whoisumair.github.io/dog-care-calculators/
+- **Live:** https://whoisumair.github.io/dog-care-calculators/
 - Live versions of these tools also run on [WagMentor](https://wagmentor.com/), the dog-training site I build and run.
 
 ## Tech
